@@ -1,0 +1,10 @@
+# 旅行文件、记忆、向量缓存
+memory.json
+knowledge_embeddings.json
+__pycache__/
+*.pyc
+.DS_Store
+
+# Secrets 文件（包含 API Key，绝对不能上传）
+.streamlit/secrets.toml
+travel_agent_v2.py
